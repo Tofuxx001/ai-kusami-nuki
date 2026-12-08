@@ -41,3 +41,4 @@ AI判定ツールで判定されなくなることは保証しません。目指
 ## ライセンス
 
 [MIT License](./LICENSE)
+# ai-kusami-nuki
