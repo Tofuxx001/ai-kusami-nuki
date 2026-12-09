@@ -11,10 +11,12 @@
 ### Claude（claude.ai・デスクトップアプリ）
 
 1. Settings > Capabilities で「Code execution and file creation」（新しい設定画面では「Create and edit files」）をオンにします。
-2. このリポジトリの [ai-kusami-nuki.zip](./ai-kusami-nuki.zip) をダウンロードします。
-3. Customize > Skills を開き、「+」→「+ Create skill」→「Upload a skill」の順に選んで、ZIPをアップロードします。
+2. このリポジトリの [ai-kusami-nuki.zip](./ai-kusami-nuki.zip) をダウンロードします。緑の「Code」ボタンにある「Download ZIP」は使わないでください。中のフォルダ名が `ai-kusami-nuki-main` になり、skillの名前と合わなくなります。
+3. サイドバーの「プラグイン」を開き、右上の「追加」→「プラグインをアップロード」を選んで、ZIPをアップロードします。
 
-TeamプランやEnterpriseプランでは、組織の管理者がskillを有効にしている必要があります。
+サイドバーにまだ「カスタマイズ」が出ている場合は、その中の「スキル」から同じZIPをアップロードします。TeamプランやEnterpriseプランでは、組織の管理者がskillを有効にしている必要があります。
+
+外すときは、プラグインのページでこのskillを開き、「追加済み」の横の「…」から「無効にする」か「削除」を選びます。画面ごとの手順は[Claudeのスキル導入方法](https://acetylcholine.synapstudio.com/blog/claude-skill-install)に載せています。
 
 ### Claude Code
 
@@ -41,4 +43,3 @@ AI判定ツールで判定されなくなることは保証しません。目指
 ## ライセンス
 
 [MIT License](./LICENSE)
-# ai-kusami-nuki
